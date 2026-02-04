@@ -1,0 +1,23 @@
+# Large raw data files (add your data locally, don't commit)
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.xls
+data/raw/*.json
+data/raw/*.parquet
+
+# Keep processed data small and tracked (or add to ignore if too large)
+# data/processed/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
