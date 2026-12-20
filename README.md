@@ -1,36 +1,28 @@
-# Hi, I’m Melanie 👋
+# Hi, I'm Melanie 👋
 
-I am a psychologist and currently work as an instructional designer at a management school. I want to refocus my career toward data analysis, empirical research, and AI supported working environments. My background combines statistical training from psychology with hands on experience in digital learning and Python based workflows. I am currently building a portfolio in data analytics and exploring how data and AI can improve learning, decision making, and user experience.
+Data Analyst with a background in psychology (M.Sc.) and instructional design. Since 2026 I've been working as a data analyst at a German public-sector professional body in healthcare, where I'm building a data analytics function largely from scratch: reporting, forecasting, data quality and data governance.
 
-### 🔍 Focus Areas
-- Data analytics and visualization  
-- Applied statistics in psychology  
-- Python for data processing and small workflow automation  
-- SQL for data extraction  
-- AI tools and prompt engineering  
-- Designing and evaluating digital learning systems  
+Before that I spent five years designing digital learning at a business school, so I care a lot about making data understandable for people who don't live in spreadsheets.
 
-### 🧠 What I bring
-- Strong statistical foundation in regression, ANOVA, SEM and experimental design  
-- Experience with Python, R, SPSS and AMOS for data analysis  
-- Daily practical use of AI tools such as ChatGPT and Claude  
-- Background in instructional design, research methods and empirical thinking  
-- Ability to explain complex concepts clearly and build user centered solutions  
+### 🔍 What I work on
+- Reporting and analysis pipelines in Python / Jupyter (pandas, data cleaning, automated Excel output)
+- Forecasting models, including machine-learning approaches
+- Statistics and data visualization for non-technical audiences
+- Data governance: documentation standards, data ownership, data stewardship
+- Responsible use of AI in organizations
 
-### 📘 What I’m working on
-- Building small data analytics projects in Python  
-- Exploring open datasets from psychology, education and travel related contexts for fun  
-- Developing simple scripts that support my daily work in digital learning  
-- Creating a portfolio that combines psychology and data science  
+### 🧠 Toolbox
+- **Languages & analysis:** Python (pandas, openpyxl, scikit-learn), R, SQL, SPSS, AMOS
+- **Statistics:** regression, ANOVA, factor analysis, SEM, experimental design
+- **Visualization & BI:** Jupyter, Tableau basics, Qlik
+- **Other:** Microsoft 365 / Lists, instructional design, e-learning authoring
 
-### 📂 Upcoming Projects
-- Exploratory data analysis in travel psychology such as recovery and well being on trips  
-- Small Python notebooks that document my learning progress  
-- A mini project applying psychological methods to real world datasets  
-- SQL exercises and data cleaning practice  
+### 📘 Currently learning
+- Machine learning for forecasting
+- Data warehouse concepts and data pipelines
+- Data governance in practice
 
-### 💬 Let’s connect
-
-If you are working at the intersection of data, learning and psychology or if you are looking for someone with an analytical mindset and a hands on tech approach, feel free to reach out.
+### 💬 Let's connect
+I'm interested in public-sector data, healthcare data, and the space where statistics, communication and learning meet. Feel free to reach out.
 
 📧 **melanie.lackner@gmail.com**
